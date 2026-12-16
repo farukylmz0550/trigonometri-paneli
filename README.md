@@ -70,10 +70,13 @@ python3 -m http.server 8000
 ├── index.html          # uygulamanın tamamı
 ├── assets/
 │   └── ekran-goruntusu.png
+├── LICENSE             # CC0 1.0 Universal
 ├── README.md
 └── .gitignore
 ```
 
 ## Lisans
 
-Belirtilmemiş; kişisel/öğrenim amaçlı kullanım içindir.
+[![CC0](https://img.shields.io/badge/License-CC0-blue.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+Bu proje [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) ile lisanslanmıştır: eser kamu malına (public domain) adanmıştır. Kopyalama, değiştirme ve dağıtma serbesttir; izin almaya gerek yoktur. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
